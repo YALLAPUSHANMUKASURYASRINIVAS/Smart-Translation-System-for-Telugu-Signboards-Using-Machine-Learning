@@ -1,0 +1,6 @@
+Metric,Value
+Val Loss,14.073761940002441
+CER,0.9962022149719827
+WER,1.0
+Char Accuracy,0.0037977850280173087
+Sequence Accuracy,0.0
